@@ -2,9 +2,9 @@ This is a list of planned Appendices in no particular order.
 
 * [User commands](User-commands)
 
-* [Dyalog APL and data storage](Dyalog-APL-and-data-storage)
+* [Launching APL](Launching-APL)
 
-* [Professional programming - dos and donts](Professional-programming)
+* [Development tools](Development-tools)
 
 
 ------
