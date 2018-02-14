@@ -1,5 +1,5 @@
 [Home](wiki)
 
-[Chapters](Chapters)
+[Planned Chapters](Chapters)
 
-[Appendices](Appendices)
+[Planned Appendices](Appendices)
