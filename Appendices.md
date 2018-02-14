@@ -5,6 +5,3 @@ This is a list of planned Appendices in no particular order.
 * [Launching APL](Launching-APL)
 
 * [Development tools](Development-tools)
-
-
-------
