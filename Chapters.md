@@ -10,4 +10,4 @@ Chapters underneath the horizontal line are not exactly planned, they are just i
 
 ------
 
-1. Chapter rgearding `⎕NA`.
+1. Chapter regarding `⎕NA`.
